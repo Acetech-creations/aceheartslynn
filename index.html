@@ -45,11 +45,11 @@ body{margin:0;min-height:100vh;min-height:100dvh;overflow:hidden;color:#faf5ff;b
 <div class="rose-wrap" aria-hidden="true">
 <svg class="rose" id="rose" viewBox="0 0 420 610" role="img" aria-label="A purple rose blooming from fairy dust">
 <defs>
-<linearGradient id="stem" x1="0" x2="1"><stop stop-color="#42205e"/><stop offset=".48" stop-color="#bd92dc"/><stop offset="1" stop-color="#512766"/></linearGradient>
-<linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#251535"/><stop offset=".48" stop-color="#734990"/><stop offset="1" stop-color="#cba6eb"/></linearGradient>
-<radialGradient id="petal" cx="35%" cy="24%"><stop stop-color="#f6e7ff"/><stop offset=".22" stop-color="#e9c5ff"/><stop offset=".56" stop-color="#bd75ec"/><stop offset=".84" stop-color="#8128b6"/><stop offset="1" stop-color="#42105c"/></radialGradient>
-<radialGradient id="petal2" cx="33%" cy="19%"><stop stop-color="#fff4ff"/><stop offset=".24" stop-color="#dcb1fb"/><stop offset=".68" stop-color="#9b43d0"/><stop offset="1" stop-color="#581077"/></radialGradient>
-<radialGradient id="heart" cx="35%" cy="25%"><stop stop-color="#ffeaff"/><stop offset=".3" stop-color="#e8aeff"/><stop offset=".72" stop-color="#a72fe1"/><stop offset="1" stop-color="#50116f"/></radialGradient>
+<linearGradient id="stem" x1="0" x2="1"><stop stop-color="#174b2a"/><stop offset=".48" stop-color="#83c96b"/><stop offset="1" stop-color="#24552b"/></linearGradient>
+<linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#123d27"/><stop offset=".45" stop-color="#39864a"/><stop offset=".82" stop-color="#83c96b"/><stop offset="1" stop-color="#c0e78c"/></linearGradient>
+<radialGradient id="petal" cx="35%" cy="24%"><stop stop-color="#fff0ec"/><stop offset=".18" stop-color="#ffb2aa"/><stop offset=".48" stop-color="#ed4352"/><stop offset=".8" stop-color="#bf1237"/><stop offset="1" stop-color="#700b2a"/></radialGradient>
+<radialGradient id="petal2" cx="33%" cy="19%"><stop stop-color="#fff4ee"/><stop offset=".2" stop-color="#ff9a91"/><stop offset=".58" stop-color="#e52b48"/><stop offset=".86" stop-color="#a90e35"/><stop offset="1" stop-color="#650b2b"/></radialGradient>
+<radialGradient id="heart" cx="35%" cy="25%"><stop stop-color="#ffe6e2"/><stop offset=".22" stop-color="#ff807b"/><stop offset=".64" stop-color="#d51a43"/><stop offset="1" stop-color="#680c2b"/></radialGradient>
 <filter id="glow"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <filter id="soft"><feGaussianBlur stdDeviation="2.2"/></filter>
 </defs>
@@ -59,7 +59,7 @@ body{margin:0;min-height:100vh;min-height:100dvh;overflow:hidden;color:#faf5ff;b
 <path class="leaf" pathLength="1" d="M210 360 C257 285 317 294 310 337 C302 374 257 386 210 360Z" fill="url(#leaf)" stroke="#d7b2ed" stroke-opacity=".65" stroke-width="2" stroke-linejoin="round"/>
 <path d="M111 378 Q157 373 199 397 M303 321 Q263 338 219 364" fill="none" stroke="#dfc3f0" stroke-opacity=".62" stroke-width="1.6"/>
 <path class="sepal" pathLength="1" d="M210 233 C183 210 165 216 176 241 C183 254 198 250 210 244 C222 250 239 254 245 239 C254 219 233 210 210 233Z" fill="#57316e" stroke="#d5adee" stroke-width="2"/>
-<ellipse cx="210" cy="206" rx="84" ry="76" fill="#aa55d5" opacity=".12" filter="url(#glow)"/>
+<ellipse cx="210" cy="206" rx="84" ry="76" fill="#fa385d" opacity=".18" filter="url(#glow)"/>
 <g class="petal p1"><path d="M211 223 C162 224 132 193 146 157 C158 126 194 127 213 157 C223 174 222 204 211 223Z" fill="url(#petal)" stroke="#edccff" stroke-opacity=".65" stroke-width="2"/></g>
 <g class="petal p2"><path d="M210 224 C184 174 201 133 235 129 C270 125 287 156 267 188 C252 212 230 224 210 224Z" fill="url(#petal2)" stroke="#f0d7ff" stroke-opacity=".62" stroke-width="2"/></g>
 <g class="petal p3"><path d="M207 221 C160 248 120 231 119 198 C118 168 149 151 181 172 C200 184 210 204 207 221Z" fill="url(#petal2)" stroke="#edccff" stroke-opacity=".62" stroke-width="2"/></g>
@@ -71,7 +71,7 @@ body{margin:0;min-height:100vh;min-height:100dvh;overflow:hidden;color:#faf5ff;b
 <g class="petal p9"><path d="M203 211 C189 190 194 169 211 165 C230 160 242 181 231 199 C224 211 213 216 203 211Z" fill="url(#petal2)" stroke="#f6e7ff" stroke-opacity=".8" stroke-width="2"/></g>
 <g class="petal p10"><path d="M204 216 C189 207 192 190 205 184 C219 178 232 190 229 204 C226 216 214 222 204 216Z" fill="url(#heart)" stroke="#fff0ff" stroke-opacity=".92" stroke-width="2"/></g>
 <g class="center"><circle cx="212" cy="203" r="4" fill="#fff2ff"/><path d="M207 205 Q211 195 216 203" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></g>
-<g fill="#f6dfff" opacity=".75"><circle cx="169" cy="226" r="2"/><circle cx="260" cy="227" r="2.4"/><circle cx="187" cy="145" r="1.5"/><circle cx="240" cy="154" r="1.7"/></g>
+<g fill="#ffe2d9" opacity=".75"><circle cx="169" cy="226" r="2"/><circle cx="260" cy="227" r="2.4"/><circle cx="187" cy="145" r="1.5"/><circle cx="240" cy="154" r="1.7"/></g>
 </svg>
 </div>
 <button class="restart" id="restart">Watch it bloom again ✧</button>
