@@ -2,163 +2,97 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#10051f">
-<title>The Purple Garden of Little Things</title>
+<title>For Kwambokaa 💜</title>
 <style>
-*{box-sizing:border-box} :root{color-scheme:dark;--ink:#10051f;--lav:#d8b4fe;--white:#faf5ff;--silver:#e4d9f7;--line:rgba(216,180,254,.25)}
-body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 24%,#3b1761 0%,#24103f 38%,#10051f 78%);color:var(--white);font:16px/1.65 system-ui,sans-serif;overflow-x:hidden}
-button,select,input{font:inherit}button{cursor:pointer;color:inherit;touch-action:manipulation}button:focus-visible,select:focus-visible{outline:3px solid #f3e8ff;outline-offset:3px}
-button{border:1px solid var(--line);background:#2e1065;border-radius:16px;min-height:48px;padding:10px 16px}button:active{transform:scale(.97)}button:hover{border-color:var(--lav)}
-.sky{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}.sky canvas{width:100%;height:100%}
-.shell{width:min(100%,760px);margin:auto;min-height:100vh;min-height:100dvh;padding:max(20px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
-header{display:flex;align-items:center;justify-content:space-between;gap:8px}.brand{font-size:.68rem;letter-spacing:.22em;color:var(--silver);font-weight:700}.tools{display:flex;gap:8px}.icon{width:48px;height:48px;padding:0;border-radius:50%;background:#24103f;font-size:1.2rem}
-.progress{display:flex;align-items:center;gap:12px;margin:18px 0 8px;color:var(--lav);font-size:.66rem;letter-spacing:.13em;text-transform:uppercase}.track{height:3px;flex:1;background:#44235f;border-radius:8px;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,#9333ea,#e9d5ff);transition:width .4s}
-main{text-align:center;padding:0 0 24px}.scene{animation:appear .45s ease both}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.eyebrow{font-size:.68rem;letter-spacing:.24em;font-weight:650;text-transform:uppercase;color:var(--lav)}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.12;margin:10px 0;color:#f3e8ff}h1{font-size:clamp(2rem,8.4vw,4.7rem);letter-spacing:.015em}h2{font-size:clamp(1.7rem,6.5vw,3rem)}p{font-size:clamp(.96rem,4vw,1.13rem);line-height:1.65;margin:12px auto;color:#e9d5ff;max-width:52ch}.muted{color:#c4a9df;font-size:.85rem}.art{width:100%;max-width:520px;margin:8px auto 12px;position:relative;isolation:isolate}.art svg{display:block;width:100%;height:auto;overflow:visible}.hero{max-width:520px;margin:0 auto}.hero svg{max-height:42vh;min-height:175px}.primary{display:block;width:min(90%,360px);min-height:56px;border-radius:999px;background:linear-gradient(120deg,#6d28d9,#9333ea 55%,#a855f7);border:1px solid #d8b4fe;color:white;font-weight:700;font-size:.82rem;letter-spacing:.09em;box-shadow:0 6px 26px #7c3aed55;margin:18px auto 8px}.secondary{background:transparent;border-color:transparent;color:var(--lav);font-size:.88rem}.row{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap}.panel{background:linear-gradient(145deg,#2e1065aa,#1b0a33cc);border:1px solid var(--line);border-radius:24px;padding:16px;margin:14px auto;max-width:540px}.chips{display:flex;gap:8px;overflow-x:auto;padding:6px 2px 12px;scrollbar-width:thin;scrollbar-color:#7c3aed transparent}.chip{flex:0 0 auto;min-width:74px;padding:8px 12px;font-size:.8rem}.chip svg{width:42px;height:48px;display:block;margin:auto}.chosen{border-color:#e9d5ff;background:#58308a;box-shadow:0 0 12px #a855f744}
-label{display:block;color:var(--lav);font-size:.85rem;margin:12px 0 5px}select{width:100%;min-height:48px;border-radius:12px;background:#24103f;color:var(--white);border:1px solid var(--line);padding:8px}.hold{user-select:none;-webkit-user-select:none;touch-action:none}.meter{height:8px;background:#462065;border-radius:8px;overflow:hidden;margin:12px auto;max-width:300px}.meter i{display:block;height:100%;background:linear-gradient(90deg,#9333ea,#e9d5ff);width:0}
-.butterfield{position:relative;height:250px;border-radius:24px;background:radial-gradient(ellipse at 50% 80%,#643395,#24103f 65%,#10051f);overflow:hidden;border:1px solid var(--line)}.butter{position:absolute;width:64px;height:64px;padding:8px;border:0;background:transparent;animation:flutter 4s ease-in-out infinite alternate}.butter svg{width:100%;height:100%;filter:drop-shadow(0 0 6px #c084fc)}@keyframes flutter{0%{transform:translate(-7px,5px) rotate(-10deg)}100%{transform:translate(7px,-7px) rotate(10deg)}}.caught{animation:none;opacity:.35}
-.jewel{border:1px solid var(--line);border-radius:28px;background:radial-gradient(ellipse at 50% 28%,#63389b,#2e1065 45%,#1b0a33 85%);overflow:hidden;touch-action:pan-y}.jewel svg{transition:transform .35s}.paper{background:linear-gradient(135deg,#f3e8ff,#d8b4fe);color:#351357;text-align:left;border:4px double #a275c5;border-radius:18px;padding:clamp(20px,6vw,40px);margin:16px auto;box-shadow:0 10px 30px #10051f77}.paper p{color:#351357;white-space:pre-line}.paper h2{color:#3b1761}.seal{font-size:1.5rem;color:#6b21a8}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.grid button{min-height:76px}.grid span{display:block;font-size:1.4rem}
-dialog{color:var(--white);background:#24103f;border:1px solid var(--line);border-radius:24px;width:min(90vw,390px);padding:20px;max-height:85dvh;overflow:auto}dialog::backdrop{background:#10051fbb}dialog h2{font-size:1.5rem}input[type=range]{width:100%;accent-color:#c084fc}.float{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:3;border-radius:50%;width:54px;height:54px;padding:0;background:#581c87;font-size:1.6rem;box-shadow:0 4px 18px #10051f}.navlist{display:grid;grid-template-columns:1fr 1fr;gap:8px}.navlist button{text-align:left}.notice{min-height:1.6em;color:var(--lav);font-size:.9rem}.spark{animation:glint 2.5s ease-in-out infinite}@keyframes glint{50%{opacity:.45}}.burst{animation:burst .7s ease-out}@keyframes burst{50%{filter:brightness(1.7);transform:scale(1.03)}}
-@media(min-width:700px){.shell{padding-top:32px}.hero svg{max-height:46vh}.panel{padding:24px}}
-@media(max-width:340px){.grid{grid-template-columns:1fr}.brand{letter-spacing:.1em}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
-.final-bouquet,.final-ring{position:absolute;pointer-events:none;filter:drop-shadow(0 4px 7px #10051f88)}.final-bouquet{width:34%;left:25%;bottom:2%}.final-ring{width:24%;right:22%;bottom:4%}
-body.low *,body.low *::before,body.low *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+:root{color-scheme:dark;--lilac:#e9d5ff;--lav:#c084fc;--violet:#9333ea;--silver:#e4d9f7}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;overflow:hidden;color:#faf5ff;background:radial-gradient(ellipse at 50% 53%,#32104f 0%,#1d0b32 38%,#10051f 78%);font-family:Georgia,'Times New Roman',serif}
+.scene{position:relative;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;padding:max(28px,env(safe-area-inset-top)) 18px max(26px,env(safe-area-inset-bottom));isolation:isolate}
+#sky{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.moon{position:absolute;top:12%;right:13%;width:clamp(42px,12vw,76px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 32%,#fff 0,#e9d5ff 29%,#c084fc 67%,#7540a3 100%);box-shadow:0 0 26px #c084fc88,0 0 80px #9333ea44;opacity:.8}
+.halo{position:absolute;width:min(88vw,510px);aspect-ratio:1;border:1px solid #d8b4fe12;border-radius:50%;box-shadow:0 0 70px #9333ea16,inset 0 0 70px #9333ea12;pointer-events:none}
+.halo:before,.halo:after{content:'';position:absolute;inset:9%;border:1px solid #d8b4fe12;border-radius:50%}.halo:after{inset:19%;border-color:#c084fc18}
+.message{position:absolute;z-index:3;text-align:center;width:min(92vw,560px);padding:0 12px;opacity:0;transform:translateY(12px);transition:opacity 1s ease,transform 1s ease;pointer-events:none}
+.message.show{opacity:1;transform:translateY(0)}
+.opening{top:clamp(10%,calc(50% - 275px),23%)}.opening h1{font-size:clamp(2rem,8vw,3.5rem);line-height:1.15;font-weight:400;margin:0;text-shadow:0 0 28px #c084fc77}
+.opening .tiny{margin-top:13px;color:#c9b3df;font:600 .65rem/1.4 system-ui,sans-serif;letter-spacing:.32em;text-transform:uppercase}
+.outro{bottom:clamp(7%,calc(50% - 275px),16%)}.outro h2{font-size:clamp(1.8rem,7vw,3rem);font-weight:400;margin:0 0 8px;text-shadow:0 0 24px #a855f788}.outro p{font:500 .68rem system-ui,sans-serif;letter-spacing:.36em;color:#cbb8dc;margin:0;text-transform:uppercase}
+.rose-wrap{position:absolute;top:50%;left:50%;width:min(88vw,470px);height:min(75vh,690px);transform:translate(-50%,-45%);display:grid;place-items:center}
+.rose{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 18px #a855f755);opacity:0;transform:translateY(28px) scale(.72);transform-origin:50% 75%;transition:opacity 1.3s ease,transform 2s cubic-bezier(.16,.8,.22,1)}
+.rose.grow{opacity:1;transform:translateY(0) scale(1)}
+.stalk,.leaf,.sepal{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.8s ease}
+.rose.grow .stalk,.rose.grow .leaf,.rose.grow .sepal{stroke-dashoffset:0}
+.petal{transform-box:fill-box;transform-origin:center;opacity:0;transform:scale(.05) rotate(-16deg);transition:transform 1.1s cubic-bezier(.16,.85,.3,1),opacity .9s ease}
+.rose.grow .petal{opacity:1;transform:scale(1) rotate(0)}
+.rose.grow .p1{transition-delay:1.45s}.rose.grow .p2{transition-delay:1.62s}.rose.grow .p3{transition-delay:1.8s}.rose.grow .p4{transition-delay:1.98s}.rose.grow .p5{transition-delay:2.13s}.rose.grow .p6{transition-delay:2.28s}.rose.grow .p7{transition-delay:2.42s}.rose.grow .p8{transition-delay:2.56s}.rose.grow .p9{transition-delay:2.68s}.rose.grow .p10{transition-delay:2.8s}
+.center{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.1);transition:transform .8s 2.86s cubic-bezier(.2,.8,.2,1),opacity .65s 2.86s}
+.rose.grow .center{opacity:1;transform:scale(1)}
+.rose.dissolve{animation:vanish 2.1s ease-in forwards}
+@keyframes vanish{0%{opacity:1;filter:drop-shadow(0 0 20px #d8b4feaa);transform:translateY(0) scale(1); }35%{filter:drop-shadow(0 0 48px #c084fc);transform:translateY(-8px) scale(1.03)}100%{opacity:0;filter:blur(8px) drop-shadow(0 0 55px #a855f7);transform:translateY(-18px) scale(.86)}}
+.restart{position:absolute;z-index:5;bottom:max(22px,env(safe-area-inset-bottom));min-height:48px;padding:0 21px;color:#dbc8ef;background:#28123b;border:1px solid #c084fc55;border-radius:999px;font:600 .68rem system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:0;pointer-events:none;transition:opacity .5s}
+.restart.show{opacity:1;pointer-events:auto}.restart:active{transform:scale(.96)}
+.signature{position:absolute;bottom:max(12px,env(safe-area-inset-bottom));font:500 .55rem system-ui,sans-serif;letter-spacing:.22em;color:#8d719e;text-transform:uppercase;opacity:.7}
+@media(max-height:650px){.rose-wrap{height:70vh;width:min(78vw,390px)}.opening{top:10%}.outro{bottom:9%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<div class="sky" aria-hidden="true"><canvas id="dust"></canvas></div>
-<div class="shell">
-<header><div class="brand">✧ &nbsp; PURPLE GARDEN</div><div class="tools"><button class="icon" id="audioBtn" aria-label="Audio settings">♫</button><button class="icon" id="qualityBtn" aria-label="Visual settings">✧</button></div></header>
-<div class="progress"><span id="stepLabel">Arrival</span><div class="track"><div class="fill" id="fill"></div></div><span id="count"></span></div>
-<main id="main"></main>
+<main class="scene" aria-label="A purple rose for Kwambokaa">
+<canvas id="sky" aria-hidden="true"></canvas><div class="moon" aria-hidden="true"></div><div class="halo" aria-hidden="true"></div>
+<section class="message opening show" id="opening"><h1>For you my pwetty<br>Kwambokaa,,,</h1><div class="tiny">a little something, just for you</div></section>
+<div class="rose-wrap" aria-hidden="true">
+<svg class="rose" id="rose" viewBox="0 0 420 610" role="img" aria-label="A purple rose blooming from fairy dust">
+<defs>
+<linearGradient id="stem" x1="0" x2="1"><stop stop-color="#42205e"/><stop offset=".48" stop-color="#bd92dc"/><stop offset="1" stop-color="#512766"/></linearGradient>
+<linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#251535"/><stop offset=".48" stop-color="#734990"/><stop offset="1" stop-color="#cba6eb"/></linearGradient>
+<radialGradient id="petal" cx="35%" cy="24%"><stop stop-color="#f6e7ff"/><stop offset=".22" stop-color="#e9c5ff"/><stop offset=".56" stop-color="#bd75ec"/><stop offset=".84" stop-color="#8128b6"/><stop offset="1" stop-color="#42105c"/></radialGradient>
+<radialGradient id="petal2" cx="33%" cy="19%"><stop stop-color="#fff4ff"/><stop offset=".24" stop-color="#dcb1fb"/><stop offset=".68" stop-color="#9b43d0"/><stop offset="1" stop-color="#581077"/></radialGradient>
+<radialGradient id="heart" cx="35%" cy="25%"><stop stop-color="#ffeaff"/><stop offset=".3" stop-color="#e8aeff"/><stop offset=".72" stop-color="#a72fe1"/><stop offset="1" stop-color="#50116f"/></radialGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft"><feGaussianBlur stdDeviation="2.2"/></filter>
+</defs>
+<ellipse cx="210" cy="505" rx="92" ry="19" fill="#af62dc" opacity=".15" filter="url(#soft)"/>
+<path class="stalk" pathLength="1" d="M210 481 C204 421 220 350 210 291 C205 262 202 238 211 218" fill="none" stroke="url(#stem)" stroke-width="11" stroke-linecap="round"/>
+<path class="leaf" pathLength="1" d="M207 393 C153 325 95 338 105 383 C117 421 170 417 207 393Z" fill="url(#leaf)" stroke="#d7b2ed" stroke-opacity=".65" stroke-width="2" stroke-linejoin="round"/>
+<path class="leaf" pathLength="1" d="M210 360 C257 285 317 294 310 337 C302 374 257 386 210 360Z" fill="url(#leaf)" stroke="#d7b2ed" stroke-opacity=".65" stroke-width="2" stroke-linejoin="round"/>
+<path d="M111 378 Q157 373 199 397 M303 321 Q263 338 219 364" fill="none" stroke="#dfc3f0" stroke-opacity=".62" stroke-width="1.6"/>
+<path class="sepal" pathLength="1" d="M210 233 C183 210 165 216 176 241 C183 254 198 250 210 244 C222 250 239 254 245 239 C254 219 233 210 210 233Z" fill="#57316e" stroke="#d5adee" stroke-width="2"/>
+<ellipse cx="210" cy="206" rx="84" ry="76" fill="#aa55d5" opacity=".12" filter="url(#glow)"/>
+<g class="petal p1"><path d="M209 221 C157 204 148 161 174 137 C198 115 226 142 223 179 C221 198 216 212 209 221Z" fill="url(#petal)" stroke="#edccff" stroke-opacity=".62" stroke-width="2"/></g>
+<g class="petal p2"><path d="M213 220 C213 169 238 130 270 142 C301 154 289 198 250 216 C235 223 224 225 213 220Z" fill="url(#petal2)" stroke="#f0d7ff" stroke-opacity=".58" stroke-width="2"/></g>
+<g class="petal p3"><path d="M208 220 C161 232 122 213 130 181 C137 152 176 157 202 185 C211 195 214 208 208 220Z" fill="url(#petal2)" stroke="#edccff" stroke-opacity=".55" stroke-width="2"/></g>
+<g class="petal p4"><path d="M213 218 C244 188 286 186 294 214 C301 243 262 263 229 243 C218 236 213 228 213 218Z" fill="url(#petal)" stroke="#edccff" stroke-opacity=".55" stroke-width="2"/></g>
+<g class="petal p5"><path d="M206 219 C191 257 155 277 135 255 C115 232 139 201 176 199 C191 198 201 207 206 219Z" fill="url(#petal)" stroke="#edccff" stroke-opacity=".56" stroke-width="2"/></g>
+<g class="petal p6"><path d="M216 220 C222 258 250 282 273 263 C296 244 278 213 247 202 C231 196 219 205 216 220Z" fill="url(#petal2)" stroke="#edccff" stroke-opacity=".6" stroke-width="2"/></g>
+<g class="petal p7"><path d="M204 214 C184 178 189 141 212 134 C239 126 251 160 235 191 C228 205 217 213 204 214Z" fill="url(#petal2)" stroke="#f3dcff" stroke-opacity=".65" stroke-width="2"/></g>
+<g class="petal p8"><path d="M207 225 C178 244 164 225 175 207 C183 195 196 195 208 204 C220 190 239 198 241 213 C243 230 225 241 207 225Z" fill="url(#petal)" stroke="#f4dcff" stroke-opacity=".7" stroke-width="2"/></g>
+<g class="petal p9"><path d="M204 212 C193 191 199 171 214 170 C231 169 237 191 224 207 C218 214 212 216 204 212Z" fill="url(#petal2)" stroke="#f6e7ff" stroke-opacity=".8" stroke-width="2"/></g>
+<g class="petal p10"><path d="M205 218 C193 209 194 194 205 189 C217 184 229 194 225 207 C222 215 214 220 205 218Z" fill="url(#heart)" stroke="#fff0ff" stroke-opacity=".9" stroke-width="2"/></g>
+<g class="center"><circle cx="212" cy="203" r="4" fill="#fff2ff"/><path d="M207 205 Q211 195 216 203" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></g>
+<g fill="#f6dfff" opacity=".75"><circle cx="169" cy="226" r="2"/><circle cx="260" cy="227" r="2.4"/><circle cx="187" cy="145" r="1.5"/><circle cx="240" cy="154" r="1.7"/></g>
+</svg>
 </div>
-<button class="float" id="navBtn" aria-label="Open garden navigation" hidden>✿</button>
-<dialog id="modal"></dialog>
+<section class="message outro" id="outro"><h2>Hope imebamba,,</h2><p>made with a little fairy dust</p></section>
+<button class="restart" id="restart">Watch it bloom again ✧</button>
+</main>
 <script>
-const $=s=>document.querySelector(s), main=$('#main'), modal=$('#modal');
-const flowers=['Rose','Lavender','Lilac','Tulip','Orchid','Violet','Wisteria','Iris','Daisy','Amethyst'];
-const colors=['#a855f7','#b69af4','#d8b4fe','#9333ea','#c084fc','#7c3aed','#ae82e8','#7651d7','#e9d5ff','#ad55ed'];
-const rings=['Amethyst Crown','Lavender Butterfly','Purple Moon','Royal Flower','Galaxy','Lilac Heart','Secret Amethyst'];
-const stages=['Home','Flowers','Butterflies','Bouquet','Rings','Letters','Wishes','Magic mode','Finale'];
-let stage=0, seed=0, growth=0, holdFrame=0, caught=new Set(), bouquet=[0,1,2,0,1], history=[], wrap=0,ribbon=0,ring=0,selected=-1,angle=0,zoom=false,letter=0,wished=false,unlocked=false,quality='Balanced',music=false,fx=true,vol=.35,ctx=null,master=null,ambient=null;
-const wrapNames=['Deep purple velvet','Soft lavender','Translucent lilac','Midnight violet','White and silver','Blush'];
-const ribbonNames=['Silver','Lavender','Royal purple','Satin violet','Rose gold'];
-const wraps=['#3b1761','#bda0e8','#b18ad9','#24103f','#ddd4e9','#f4c6df'], ribbons=['#e4d9f7','#d8b4fe','#6d28d9','#a855f7','#e7adad'];
-let uid=0;
-function defs(id){return `<defs>
-<radialGradient id="p${id}" cx="35%" cy="24%"><stop stop-color="#f3e8ff"/><stop offset=".28" stop-color="#d8b4fe"/><stop offset=".66" stop-color="#a855f7"/><stop offset="1" stop-color="#581c87"/></radialGradient>
-<linearGradient id="s${id}" x2=".8" y2="1"><stop stop-color="#66587e"/><stop offset=".23" stop-color="#faf5ff"/><stop offset=".43" stop-color="#a99abd"/><stop offset=".56" stop-color="#fff"/><stop offset=".8" stop-color="#77658c"/><stop offset="1" stop-color="#e4d9f7"/></linearGradient>
-<radialGradient id="g${id}" cx="30%" cy="20%"><stop stop-color="#fff"/><stop offset=".18" stop-color="#e9d5ff"/><stop offset=".42" stop-color="#c084fc"/><stop offset=".7" stop-color="#7c3aed"/><stop offset="1" stop-color="#3b0764"/></radialGradient>
-</defs>`}
-function flower(type,id){let p=`url(#p${id})`,out='';
- if(type===0){for(let l=0;l<4;l++){let n=7-l;for(let j=0;j<n;j++){let r=34-l*7;out+=`<path transform="rotate(${j*360/n+l*22})" d="M0 5 C${-r} 0 ${-r} ${-r} 0 ${-r} C${r} ${-r} ${r} 0 0 5" fill="${p}" stroke="#6b21a8" stroke-width=".8"/>`}}}
- else if([1,2,6,9].includes(type)){if(type===1||type===6){out='<path d="M0 34 Q-5 0 0 -42" stroke="#ad90dc" stroke-width="3" fill="none"/>';for(let j=0;j<9;j++)for(let k of [-1,1])out+=`<ellipse cx="${k*(9-j*.65)}" cy="${26-j*8}" rx="${7-j*.35}" ry="10" transform="rotate(${k*22} ${k*(9-j*.65)} ${26-j*8})" fill="${p}"/>`}
- else if(type===2){for(let j=0;j<19;j++){let a=j*2.4,r=7+Math.sqrt(j)*7;out+=`<g transform="translate(${Math.cos(a)*r} ${Math.sin(a)*r}) scale(.27)">${petals(p,4,35)}</g>`}}
- else {for(let j=0;j<7;j++)out+=`<path transform="rotate(${j*360/7})" d="M0 8 L-12 -19 L0 -45 L14 -20 Z" fill="${p}" stroke="#e9d5ff"/>`}}
- else if(type===3){out=`<path d="M0 32 Q-43 20 -36 -32 L-10 -19 L0 -42 L14 -20 L36 -32 Q44 20 0 32" fill="${p}" stroke="#d8b4fe"/><path d="M0 31 Q-20 0 -10 -19 M0 31 Q20 0 14 -20" fill="none" stroke="#7e22ce"/>`}
- else if(type===7){for(let j=0;j<3;j++)out+=`<g transform="rotate(${j*120})"><path d="M0 5 Q-35 -4 -18 -38 Q0 -54 7 -22 Q25 -6 0 5" fill="${p}"/><path d="M0 2 Q-28 18 -12 40 Q14 32 0 2" fill="${p}"/></g>`}
- else out=petals(p,type===4?5:type===8?12:5,38);
- if([4,5,8].includes(type))out+=`<circle r="7" fill="#f5d9a6"/>`;return out}
-function petals(p,n,r){let s='';for(let j=0;j<n;j++)s+=`<ellipse transform="rotate(${j*360/n})" cx="0" cy="${-r*.51}" rx="${r*(n>8?.22:.43)}" ry="${r*.55}" fill="${p}" stroke="#a855f7" stroke-width=".7"/>`;return s}
-function flowerSVG(t){let id=++uid;return `<svg viewBox="-50 -52 100 104" aria-hidden="true">${defs(id)}${flower(t,id)}</svg>`}
-function butterfly(id){return `<g fill="url(#p${id})" stroke="#e4d9f7" stroke-width="1.1"><path d="M-2 0 Q-18 -36 -37 -28 Q-43 -6 -12 7 Q-35 3 -26 23 Q-11 34 -2 5Z"/><path d="M2 0 Q18 -36 37 -28 Q43 -6 12 7 Q35 3 26 23 Q11 34 2 5Z"/></g><path d="M0 -10 Q-8 -23 -12 -22 M0 -10 Q8 -23 12 -22" stroke="#e4d9f7" fill="none"/><ellipse rx="3" ry="13" fill="#e4d9f7"/>`}
-function garden(hero=false){let id=++uid,s='';for(let j=0;j<35;j++){let x=(j*73+17)%400,y=(j*47+13)%190;s+=`<circle cx="${x}" cy="${y}" r="${j%4===0?1.8:.9}" fill="#e4d9f7" opacity="${.35+(j%5)*.12}"/>`}
- let plants='';for(let j=0;j<16;j++){let x=j*28-12,y=233+(j*17%34),t=[0,1,2,3,1,0][j%6];plants+=`<g transform="translate(${x} ${y})"><path d="M0 40 Q-8 20 0 0 M-2 26 Q-22 7 -15 23 Q-8 30 -2 26 M-2 32 Q20 10 15 26 Q8 33 -2 32" fill="#65428a" stroke="#9062b9" stroke-width="1.5"/><g transform="scale(${t===1?.42:.35})">${flower(t,id)}</g></g>`}
- return `<svg viewBox="0 0 400 280" role="img" aria-label="Moonlit purple flower garden">${defs(id)}<defs><radialGradient id="halo${id}"><stop stop-color="#c084fc" stop-opacity=".55"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient><linearGradient id="land${id}" x2="0" y2="1"><stop stop-color="#58308a"/><stop offset="1" stop-color="#170925"/></linearGradient></defs>
-<ellipse cx="200" cy="135" rx="185" ry="130" fill="url(#halo${id})"/>${s}
-<circle cx="271" cy="62" r="31" fill="url(#s${id})" opacity=".85"/><circle cx="282" cy="53" r="29" fill="#2e1065"/>
-<path d="M0 196 Q60 148 123 181 T260 171 T400 178 V280 H0Z" fill="#402165"/><path d="M0 212 Q80 174 175 207 T400 191 V280 H0Z" fill="url(#land${id})"/>
-<g transform="translate(190 147)"><path d="M0 86 Q-10 41 0 0 M-2 55 Q-43 19 -38 39 Q-25 58 -2 55 M-1 69 Q43 29 34 51 Q19 67 -1 69" stroke="#ae82e8" stroke-width="3" fill="#7750a2"/><circle r="58" fill="url(#halo${id})"/><g class="spark">${flower(0,id)}</g></g>
-${plants}<g transform="translate(88 92) scale(.55) rotate(-15)">${butterfly(id)}</g><g transform="translate(320 133) scale(.42) rotate(18)">${butterfly(id)}</g></svg>`}
-function ringSVG(n){let id=++uid,center='';
- if(n===1)center=`<g transform="translate(0 -28) scale(.9)">${butterfly(id)}</g>`;
- else if(n===2)center=`<path d="M12 -66 A27 27 0 1 0 23 -22 A24 24 0 0 1 12 -66" fill="url(#s${id})" stroke="#fff"/><circle cy="-37" r="10" fill="url(#g${id})"/>`;
- else if(n===3)center=`<g transform="translate(0 -36) scale(.73)">${flower(5,id)}</g>`;
- else if(n===5)center=`<path d="M0 -15 C-52 -43 -18 -78 0 -56 C18 -78 52 -43 0 -15" fill="url(#g${id})" stroke="#e4d9f7" stroke-width="3"/>`;
- else center=`<path d="M-25 -51 L-13 -64 L13 -64 L25 -51 L16 -25 L0 -16 L-16 -25Z" fill="url(#g${id})" stroke="#e4d9f7" stroke-width="3"/><path d="M-25 -51 L25 -51 M-13 -64 L-8 -51 L0 -16 L10 -51 L13 -64 M-8 -51 L10 -51" fill="none" stroke="#e9d5ff" opacity=".65"/>`;
- let stones='';for(let j=0;j<8;j++){let x=(j<4?-1:1)*(27+(j%4)*8),y=-28+(j%4)*5;stones+=`<circle cx="${x}" cy="${y}" r="3.7" fill="url(#s${id})" stroke="#f3e8ff" stroke-width=".7"/>`}
- return `<svg viewBox="-100 -92 200 180" role="img" aria-label="${rings[n]} ring">${defs(id)}<ellipse cy="65" rx="68" ry="9" fill="#10051f" opacity=".45"/><ellipse cy="14" rx="49" ry="48" fill="none" stroke="#564568" stroke-width="15"/><ellipse cy="12" rx="49" ry="48" fill="none" stroke="url(#s${id})" stroke-width="11"/><ellipse cy="12" rx="43" ry="42" fill="none" stroke="#e4d9f7" stroke-width="1.3"/>${stones}${center}<path d="M-32 -58 l2 -7 2 7 7 2 -7 2 -2 7 -2 -7 -7 -2Z" fill="#faf5ff" class="spark"/>${n===4?'<circle cx="4" cy="-46" r="1.6" fill="white"/><circle cx="-8" cy="-55" r="1.4" fill="white"/>':''}</svg>`}
-function bouquetSVG(){let id=++uid,s='';bouquet.forEach((t,j)=>{let a=j*2.4,r=j===0?0:Math.min(65,18+Math.sqrt(j)*15),x=150+Math.cos(a)*r,y=83+Math.sin(a)*r*.65;s+=`<path d="M150 185 Q${x} 125 ${x} ${y}" stroke="#9470bd" stroke-width="3" fill="none"/><g transform="translate(${x} ${y}) scale(.58)">${flower(t,id)}</g>`});return `<svg viewBox="0 0 300 230">${defs(id)}<ellipse cx="150" cy="113" rx="112" ry="100" fill="#a855f7" opacity=".08"/>${s}<path d="M69 119 L150 148 L231 119 L175 204 L126 204Z" fill="${wraps[wrap]}" stroke="#e4d9f7" stroke-width="1.2"/><path d="M69 119 L150 183 L231 119 M150 183 L126 204 M150 183 L175 204" fill="none" stroke="#e9d5ff" opacity=".55"/><path d="M126 180 Q93 157 104 182 Q110 195 150 184 Q190 195 196 182 Q207 157 174 180 L150 184 L133 215 L148 207 L159 216 L155 184Z" fill="${ribbons[ribbon]}" stroke="#f3e8ff"/></svg>`}
-const letters=[
- ['For Kwambokaa','Somewhere between the lavender fields and the moonlit roses, I wanted to leave you a little reminder.\n\nYour favorite color has a whole world of possibilities. I hope you find a little joy in every corner of this one.'],
- ['A little reminder','You deserve moments that feel gentle. A quiet morning, a beautiful flower, a reason to smile out of nowhere.\n\nMay you always find time to appreciate the little things.'],
- ['Until next time','This garden will be here whenever you want to wander back. Pick another flower, choose another ring, and make another wish.\n\nWith warm thoughts, always.']
-];
-function primary(text,action){return `<button class="primary" data-act="${action}">${text}</button>`}
-function next(){return primary('CONTINUE  →','next')}
-function heading(k,t,p){return `<div class="eyebrow">${k}</div><h2>${t}</h2><p>${p}</p>`}
-function render(){
- stopHold();$('#stepLabel').textContent=stage===0?'Arrival':stages[stage];$('#count').textContent=`${stage+1} / 9`;$('#fill').style.width=`${(stage+1)/9*100}%`;$('#navBtn').hidden=!unlocked;
- let html='';
- if(stage===0)html=`<div class="art hero">${garden(true)}</div><div class="eyebrow">The Purple Garden of Little Things</div><h1>KWAMBOKAA</h1><p>Somewhere between lavender skies, violet flowers and little stars…</p><p>A tiny world has been waiting for you.<br>And it’s painted in a color you love. 💜</p>${primary('ENTER MY PURPLE WORLD','next')}`;
- if(stage===1)html=heading('01 / Secret garden','Grow a little magic','Choose a seed, then hold the water button to help it bloom.')+`<div class="art" id="plant"></div><div class="meter" role="progressbar" aria-label="Flower growth" aria-valuemin="0" aria-valuemax="100"><i id="growthBar"></i></div><div class="chips">${flowers.map((f,i)=>`<button class="chip ${seed===i?'chosen':''}" data-seed="${i}">${flowerSVG(i)}${f}</button>`).join('')}</div><button class="primary hold" id="water">💧 &nbsp; HOLD TO WATER</button><button class="secondary" data-act="waterTap">Tap to water instead</button><div id="growNext"></div>`;
- if(stage===2){html=heading('02 / Butterfly garden','Meet the butterflies','Tap each resting butterfly to collect a little sparkle. Take your time.')+`<div class="butterfield" id="butterfield"></div><p class="notice" id="caughtCount"></p>${next()}`;}
- if(stage===3)html=heading('03 / Bouquet studio','Arrange your bouquet','Tap flowers to add them. Choose a wrap and ribbon for your collection.')+`<div class="art" id="bouquetArt">${bouquetSVG()}</div><div class="panel"><div class="eyebrow">Flowers · tap to add</div><div class="chips">${flowers.map((f,i)=>`<button class="chip" data-add="${i}">${flowerSVG(i)}${f}</button>`).join('')}</div><label for="wrap">Wrapping</label><select id="wrap">${wrapNames.map((n,i)=>`<option value="${i}" ${i===wrap?'selected':''}>${n}</option>`).join('')}</select><label for="ribbon">Ribbon</label><select id="ribbon">${ribbonNames.map((n,i)=>`<option value="${i}" ${i===ribbon?'selected':''}>${n}</option>`).join('')}</select><div class="row" style="margin-top:12px"><button data-act="undo">Undo</button><button data-act="reset">Reset</button></div></div>${primary('FINISH BOUQUET →','next')}`;
- if(stage===4)html=heading('04 / Jewelry box','The amethyst collection','Swipe the showcase or use the arrows to explore the rings.')+`<div class="art jewel" id="jewel">${ringSVG(ring)}</div><div class="eyebrow">${ring+1} / 7</div><h2 style="font-size:1.5rem">${rings[ring]}</h2><div class="row"><button data-act="prev" aria-label="Previous ring">←</button><button data-act="rotate">Rotate</button><button data-act="zoom">${zoom?'Reduce':'Enlarge'}</button><button data-act="ringNext" aria-label="Next ring">→</button></div><div class="row" style="margin-top:12px"><button data-act="selectRing">${selected===ring?'✓ Selected':'Select ring'}</button><button data-act="secret">Open secret</button><button data-act="ringMsg">Reveal message</button></div><p class="notice" id="ringNote"></p>${next()}`;
- if(stage===5)html=heading('05 / Letters','Lavender correspondence','Three little letters, sealed for you.')+`<article class="paper"><div class="seal">✿</div><h2>${letters[letter][0]}</h2><p>${letters[letter][1]}</p><div class="seal">❦</div></article><div class="row"><button data-act="prevLetter">← Previous</button><button data-act="nextLetter">Next →</button></div>${next()}`;
- if(stage===6)html=heading('06 / Wish under the stars','Make a wish','Close your eyes for a moment and think of something you hope for.')+`<div class="art">${wishArt()}</div>${primary(wished?'WISH SENT ✧':'SEND MY WISH','wish')}<p class="notice">${wished?'Your wish is drifting among the stars.':''}</p>${next()}`;
- if(stage===7)html=heading('07 / Little surprises','Magic mode','Pick a little surprise from the garden.')+`<div class="art" id="magicArt">${garden()}</div><div class="grid">${[['✿','Flower bloom'],['🦋','Butterfly flight'],['✧','Crystal stars'],['♡','Purple hearts']].map(([i,n],j)=>`<button data-magic="${j}"><span>${i}</span>${n}</button>`).join('')}</div><p class="notice" id="magicNote"></p>${next()}`;
- if(stage===8){unlocked=true;$('#navBtn').hidden=false;html=`<div class="art finale-art">${garden()}<div class="final-bouquet">${bouquetSVG()}</div><div class="final-ring">${ringSVG(selected<0?0:selected)}</div></div><div class="eyebrow">A little world in a color you love</div><h1>KWAMBOKAA</h1><p>Flowers fade.<br>Stars move.<br>Little moments pass.</p><p>But thoughtful things have a way of staying with us.</p><p>So here’s a little purple world you can always revisit. Filled with flowers, tiny surprises and gentle reminders that beautiful things deserve to be appreciated.</p><p>I hope it made you smile, Kwambokaa. 💜</p>${primary('REVISIT MY PURPLE GARDEN','home')}<div class="row"><button data-go="3">View my bouquet</button><button data-go="4">View my ring</button><button data-go="7">Explore the little things</button></div>`;}
- main.innerHTML=`<section class="scene">${html}</section>`;
- if(stage===1){updatePlant();let b=$('#water');b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);startHold()});['pointerup','pointercancel','pointerleave','lostpointercapture'].forEach(ev=>b.addEventListener(ev,stopHold));b.addEventListener('keydown',e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();startHold()}});b.addEventListener('keyup',stopHold);b.addEventListener('blur',stopHold)}
- if(stage===2)setupButterflies();
- if(stage===4){let x;let j=$('#jewel');j.addEventListener('pointerdown',e=>x=e.clientX);j.addEventListener('pointerup',e=>{if(x!=null&&Math.abs(e.clientX-x)>40){ring=(ring+(e.clientX<x?1:6))%7;angle=0;zoom=false;render()}x=null});j.addEventListener('pointercancel',()=>x=null);transformRing()}
-}
-function wishArt(){let id=++uid;let stars='';for(let j=0;j<35;j++){let x=(j*67+19)%300,y=(j*43+11)%160;stars+=`<circle cx="${x}" cy="${y}" r="${j%3+1}" fill="#e9d5ff" class="spark"/>`}return `<svg viewBox="0 0 300 175">${defs(id)}<rect width="300" height="175" rx="24" fill="#1b0a33"/><ellipse cx="140" cy="88" rx="123" ry="48" transform="rotate(-18 140 88)" fill="url(#p${id})" opacity=".26"/>${stars}<path d="M210 29 A36 36 0 1 0 241 82 A31 31 0 0 1 210 29" fill="url(#s${id})"/><path d="M40 91 L100 47 M49 96 L92 64" stroke="#d8b4fe" stroke-width="2"/></svg>`}
-function updatePlant(){let id=++uid,g=growth/100;$('#plant').innerHTML=`<svg viewBox="0 0 300 210">${defs(id)}<ellipse cx="150" cy="191" rx="68" ry="9" fill="#10051f" opacity=".6"/><path d="M150 152 Q${135+g*10} 100 150 ${145-g*112}" fill="none" stroke="#b18bd9" stroke-width="5"/><g opacity="${g}"><path d="M149 121 Q103 78 105 108 Q120 125 149 121 M149 103 Q192 65 193 91 Q180 106 149 103" fill="#8860b2" stroke="#d8b4fe"/></g><g transform="translate(150 ${145-g*112}) scale(${.08+g*.85})">${flower(seed,id)}</g><path d="M104 148 L116 185 Q150 198 184 185 L196 148Z" fill="url(#p${id})" stroke="#d8b4fe"/><ellipse cx="150" cy="148" rx="46" ry="10" fill="#65428a" stroke="#c084fc" stroke-width="4"/><path d="M130 164 Q150 178 170 164" fill="none" stroke="#e4d9f7"/></svg>`;$('#growthBar').style.width=growth+'%';$('.meter').setAttribute('aria-valuenow',Math.round(growth));if(growth>=100){$('#growNext').innerHTML=next();$('#water').textContent='✧ BLOOM COMPLETE';stopHold()}}
-function water(n){growth=Math.min(100,growth+n);updatePlant()}
-let lastHold=0,holding=false;
-function startHold(){if(holding||growth>=100)return;holding=true;lastHold=performance.now();sound();function tick(t){if(!holding)return;if(t-lastHold>=70){water(2);lastHold=t}if(holding)holdFrame=requestAnimationFrame(tick)}holdFrame=requestAnimationFrame(tick)}
-function stopHold(){holding=false;cancelAnimationFrame(holdFrame)}
-function setupButterflies(){let f=$('#butterfield'),id=++uid;f.innerHTML=`<svg width="0" height="0" style="position:absolute">${defs(id)}</svg>`+[0,1,2,3,4].map(i=>`<button aria-label="Butterfly ${i+1}" class="butter ${caught.has(i)?'caught':''}" data-butter="${i}" style="left:${[8,60,32,72,12][i]}%;top:${[8,12,38,62,65][i]}%;animation-delay:-${i*.7}s"><svg viewBox="-46 -38 92 76">${butterfly(id)}</svg></button>`).join('');$('#caughtCount').textContent=`${caught.size} / 5 butterflies greeted`}
-function transformRing(){let s=$('#jewel svg');if(s)s.style.transform=`scale(${zoom?1.3:1}) rotate(${angle}deg)`}
-function go(n){stage=n;if(n===8)unlocked=true;render();window.scrollTo(0,0)}
-function burst(el){if(!el)return;el.classList.remove('burst');void el.offsetWidth;el.classList.add('burst')}
-function remember(){history.push({bouquet:[...bouquet],wrap,ribbon});if(history.length>40)history.shift()}
-function refreshBouquet(){if($('#bouquetArt'))$('#bouquetArt').innerHTML=bouquetSVG()}
-document.addEventListener('click',e=>{
- let b=e.target.closest('button');if(!b)return;
- if(b.dataset.seed!==undefined){seed=+b.dataset.seed;growth=0;render();sound();return}
- if(b.dataset.add!==undefined){if(bouquet.length>=12){b.title='Bouquet holds up to 12 flowers';burst($('#bouquetArt'));return}remember();bouquet.push(+b.dataset.add);refreshBouquet();burst($('#bouquetArt'));sound();return}
- if(b.dataset.butter!==undefined){caught.add(+b.dataset.butter);setupButterflies();sound();return}
- if(b.dataset.go!==undefined){go(+b.dataset.go);sound();return}
- if(b.dataset.magic!==undefined){let names=['Flowers are blooming.','Butterflies are taking flight.','The crystals are sparkling.','Little hearts are floating.'];$('#magicNote').textContent=names[+b.dataset.magic];let a=$('#magicArt');if(+b.dataset.magic===1){let id=++uid;a.innerHTML=`<svg viewBox="0 0 300 190">${defs(id)}${[0,1,2,3,4].map((v)=>`<g transform="translate(${45+v*52} ${65+Math.sin(v*2)*35+30}) scale(.85)">${butterfly(id)}</g>`).join('')}</svg>`}else if(+b.dataset.magic===2)a.innerHTML=wishArt();else if(+b.dataset.magic===3)a.innerHTML='<svg viewBox="0 0 300 180">'+Array.from({length:12},(_,i)=>`<text x="${20+i%4*72}" y="${40+Math.floor(i/4)*55}" fill="#d8b4fe" font-size="32">♥</text>`).join('')+'</svg>';else a.innerHTML=garden();burst(a);sound();return}
- let act=b.dataset.act;if(!act)return;sound();
- switch(act){
- case 'next':go(Math.min(8,stage+1));break;
- case 'home':go(0);break;
- case 'waterTap':water(10);break;
- case 'undo':if(history.length){let h=history.pop();bouquet=h.bouquet;wrap=h.wrap;ribbon=h.ribbon;render()}break;
- case 'reset':remember();bouquet=[0,1,2,0,1];wrap=0;ribbon=0;render();break;
- case 'prev':case 'ringNext':ring=(ring+(act==='prev'?6:1))%7;angle=0;zoom=false;render();break;
- case 'rotate':angle=(angle+30)%360;transformRing();break;
- case 'zoom':zoom=!zoom;b.textContent=zoom?'Reduce':'Enlarge';transformRing();break;
- case 'selectRing':selected=ring;b.textContent='✓ Selected';$('#ringNote').textContent='Your '+rings[ring]+' ring is saved for the finale.';break;
- case 'secret':ring=6;angle=0;zoom=false;render();$('#ringNote').textContent='The secret amethyst has been discovered.';break;
- case 'ringMsg':$('#ringNote').textContent=['A little crown for your brightest days.','For the beauty of becoming.','A piece of moonlight to keep.','A flower that stays in bloom.','For all the stars you carry.','A gentle reminder of your worth.','A secret sparkle, just for you.'][ring];burst($('#jewel'));break;
- case 'prevLetter':letter=(letter+2)%3;render();break;
- case 'nextLetter':letter=(letter+1)%3;render();break;
- case 'wish':wished=true;render();burst(main.querySelector('.art'));break;
- }
-});
-document.addEventListener('change',e=>{
- if(e.target.id==='wrap'||e.target.id==='ribbon'){remember();if(e.target.id==='wrap')wrap=+e.target.value;else ribbon=+e.target.value;refreshBouquet();sound()}
-});
-function dialog(content){modal.innerHTML=content+'<button id="closeModal" class="primary">CLOSE</button>';if(!modal.open)modal.showModal();$('#closeModal').onclick=()=>modal.close()}
-$('#audioBtn').onclick=()=>{dialog(`<h2>Garden audio</h2><label><input type="checkbox" id="musicToggle" ${music?'checked':''}> Ambient music</label><label><input type="checkbox" id="fxToggle" ${fx?'checked':''}> Sound effects</label><label for="volume">Volume</label><input type="range" id="volume" min="0" max="100" value="${Math.round(vol*100)}">`);$('#musicToggle').onchange=e=>{music=e.target.checked;syncAudio()};$('#fxToggle').onchange=e=>{fx=e.target.checked;if(fx)sound()};$('#volume').oninput=e=>{vol=+e.target.value/100;syncAudio()}};
-$('#qualityBtn').onclick=()=>{dialog(`<h2>Visual settings</h2><label for="quality">Decorative effects</label><select id="quality">${['High','Balanced','Low motion'].map(q=>`<option ${q===quality?'selected':''}>${q}</option>`).join('')}</select>`);$('#quality').onchange=e=>{quality=e.target.value;document.body.classList.toggle('low',quality==='Low motion');resetDust()}};
-$('#navBtn').onclick=()=>{dialog('<h2>Explore the garden</h2><div class="navlist">'+stages.map((s,i)=>`<button data-nav="${i}">${s}</button>`).join('')+'</div>');modal.querySelectorAll('[data-nav]').forEach(b=>b.onclick=()=>{modal.close();go(+b.dataset.nav)})};
-modal.addEventListener('click',e=>{if(e.target===modal){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}});
-function audioInit(){try{if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();master=ctx.createGain();master.connect(ctx.destination)}if(ctx.state==='suspended')ctx.resume();master.gain.value=vol;return true}catch(e){return false}}
-function sound(){if(!fx||!audioInit())return;let o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime;o.type='sine';o.frequency.setValueAtTime(660,t);o.frequency.exponentialRampToValueAtTime(880,t+.12);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.11,t+.025);g.gain.exponentialRampToValueAtTime(.0001,t+.22);o.connect(g);g.connect(master);o.start(t);o.stop(t+.23);o.onended=()=>{o.disconnect();g.disconnect()}}
-function syncAudio(){if(!audioInit())return;if(ambient){ambient.forEach(o=>{try{o.stop()}catch(e){}o.disconnect()});ambient=null}master.gain.value=vol;if(music&&!document.hidden){ambient=[];[130.81,196,261.63,329.63].forEach((f,i)=>{let o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.0001,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.025/(1+i*.3),ctx.currentTime+1.5);o.connect(g);g.connect(master);o.start();ambient.push(o)})}}
-const canvas=$('#dust'),cx=canvas.getContext('2d'),reduced=matchMedia('(prefers-reduced-motion: reduce)');let dust=[],frame=0,w=0,h=0;
-function resetDust(){w=innerWidth;h=innerHeight;let d=Math.min(devicePixelRatio||1,1.5);canvas.width=w*d;canvas.height=h*d;cx.setTransform(d,0,0,d,0,0);let n=quality==='Low motion'||reduced.matches?0:quality==='High'?50:24;dust=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.4+.35,p:Math.random()*6.28}));if(!frame&&!document.hidden)frame=requestAnimationFrame(drawDust)}
-function drawDust(t){cx.clearRect(0,0,w,h);dust.forEach(d=>{d.y-=.09;if(d.y<0)d.y=h;cx.globalAlpha=.25+.2*Math.sin(t*.001+d.p);cx.fillStyle='#e9d5ff';cx.beginPath();cx.arc(d.x,d.y,d.r,0,Math.PI*2);cx.fill()});cx.globalAlpha=1;frame=dust.length?requestAnimationFrame(drawDust):0}
-document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(frame);frame=0;stopHold()}else resetDust();if(music)syncAudio()});
-window.addEventListener('resize',resetDust);reduced.addEventListener('change',resetDust);resetDust();render();
+const canvas=document.querySelector('#sky'),ctx=canvas.getContext('2d'),rose=document.querySelector('#rose'),opening=document.querySelector('#opening'),outro=document.querySelector('#outro'),restart=document.querySelector('#restart');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let W=0,H=0,dpr=1,stars=[],dust=[],raf=0,started=false,ended=false,timers=[];
+function size(){W=innerWidth;H=innerHeight;dpr=Math.min(devicePixelRatio||1,2);canvas.width=W*dpr;canvas.height=H*dpr;canvas.style.width=W+'px';canvas.style.height=H+'px';ctx.setTransform(dpr,0,0,dpr,0,0);stars=Array.from({length:Math.min(100,Math.round(W*H/6500))},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.5+.3,a:Math.random()*6.3,s:.3+Math.random()*.8}));if(!raf)raf=requestAnimationFrame(draw)}
+function particle(x,y,burst=false){let a=Math.random()*6.283,r=burst?Math.random()*90:Math.random()*30;dust.push({x:x+Math.cos(a)*r,y:y+Math.sin(a)*r,vx:(Math.random()-.5)*(burst?3:1.2),vy:(Math.random()-.5)*(burst?3:1.2)-.25,life:1,decay:Math.random()*.008+.004,size:Math.random()*2.7+.7,h:260+Math.random()*65})}
+function draw(t){ctx.clearRect(0,0,W,H);for(const s of stars){let a=.34+.36*Math.sin(t*.0007*s.s+s.a);ctx.globalAlpha=a;ctx.fillStyle='#f3e8ff';ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,6.283);ctx.fill()}ctx.globalAlpha=1;
+ if(started&&!ended){let rect=rose.getBoundingClientRect();for(let i=0;i<2;i++)particle(rect.left+rect.width*(.35+Math.random()*.3),rect.top+rect.height*(.33+Math.random()*.48))}
+ dust=dust.filter(p=>p.life>0);for(const p of dust){p.x+=p.vx;p.y+=p.vy;p.vx*=.992;p.vy*=.992;p.life-=p.decay;ctx.globalAlpha=Math.max(0,p.life);ctx.fillStyle='hsl('+p.h+' 90% 82%)';ctx.shadowColor='hsl('+p.h+' 95% 70%)';ctx.shadowBlur=12;ctx.beginPath();ctx.arc(p.x,p.y,p.size*p.life,0,6.283);ctx.fill()}ctx.shadowBlur=0;ctx.globalAlpha=1;raf=requestAnimationFrame(draw)}
+function after(ms,fn){timers.push(setTimeout(fn,reduced.matches?80:ms))}
+function begin(){if(started)return;started=true;restart.classList.remove('show');opening.classList.remove('show');after(750,()=>{rose.classList.remove('dissolve');rose.classList.add('grow')});after(reduced.matches?1800:6500,()=>dissolve())}
+function dissolve(){if(ended)return;ended=true;const r=rose.getBoundingClientRect();for(let i=0;i<230;i++)particle(r.left+r.width*.5,r.top+r.height*.35,true);rose.classList.add('dissolve');after(800,()=>outro.classList.add('show'));after(2200,()=>document.querySelector('#ily').classList.add('show'));after(3400,()=>restart.classList.add('show'))}
+function replay(){timers.forEach(clearTimeout);timers=[];started=false;ended=false;rose.classList.remove('grow','dissolve');opening.classList.add('show');outro.classList.remove('show');document.querySelector('#ily').classList.remove('show');restart.classList.remove('show');dust=[];after(2400,begin)}
+const ily=document.createElement('section');ily.className='message outro';ily.id='ily';ily.innerHTML='<h2>ILYSM</h2><p>always and forever</p>';document.querySelector('.scene').append(ily);
+restart.addEventListener('click',replay);size();addEventListener('resize',size);addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf);raf=0}else if(!raf)raf=requestAnimationFrame(draw)});
+after(2700,begin);
 </script>
 </body>
 </html>
